@@ -1,0 +1,674 @@
+
+/* ===================================== */
+/*           Extra Large Screens         */
+/*        (Desktops +1200px screens)     */
+/* ===================================== */
+@media (min-width: 1200px) {
+    header .content h1 {
+        font-size: 45px;
+    }
+    #nav-bar img {
+        width: 100px;
+    }
+}
+
+
+/* ===================================== */
+/*              Laptops                  */
+/*           (992px - 1199px)            */
+/* ===================================== */
+@media (max-width: 1199px) {
+    #nav-bar img{
+        margin-left: 40px;
+        width: 80px;
+    }
+    #nav-bar ul{
+        margin-right: 40px;
+    }
+    #nav-bar ul li a{
+        font-size: 18px;
+        padding: 10px 15px;
+    }
+    header .content h1{
+        font-size: 35px;
+    }
+}
+
+
+/* ===================================== */
+/*              Tablets                  */
+/*            (768px - 991px)            */
+/* ===================================== */
+@media (max-width: 991px) {
+
+    #nav-bar{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    #nav-bar img{
+        margin-left: 0;
+    }
+
+    #nav-bar ul{
+        margin-right: 0;
+    }
+
+    #nav-bar ul li a{
+        padding: 10px;
+        font-size: 17px;
+    }
+
+    header .content h1{
+        font-size: 30px;
+        text-align: center;
+    }
+
+    header .content p{
+        font-size: 15px;
+        text-align: center;
+        margin: 10px 20px 30px;
+    }
+}
+
+
+/* ===================================== */
+/*              Mobile                   */
+/*            (576px – 767px)            */
+/* ===================================== */
+@media (max-width: 767px) {
+
+    #nav-bar{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #nav-bar ul{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #nav-bar ul li a{
+        padding: 8px 10px;
+        font-size: 16px;
+    }
+
+    #nav-bar img{
+        width: 70px;
+    }
+
+    header .content h1{
+        font-size: 26px;
+    }
+
+    header .content p{
+        font-size: 14px;
+        margin: 10px 20px 25px;
+    }
+
+    .btn{
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
+
+
+/* ===================================== */
+/*             Small Mobile              */
+/*               (< 575px)               */
+/* ===================================== */
+@media (max-width: 575px) {
+
+    header{
+        height: 90vh;
+    }
+
+    #nav-bar ul{
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    #nav-bar ul li a{
+        padding: 6px 8px;
+        font-size: 14px;
+    }
+
+    header .content h1{
+        font-size: 22px;
+    }
+
+    header .content p{
+        font-size: 13px;
+    }
+
+    .btn{
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+}
+
+لقد أرسلت
+/* ===========================
+   🟡 شاشات كبيرة جداً +1200px
+=========================== */
+@media (min-width: 1200px) {
+  .contanir {
+    width: 70%;
+  }
+  .texts p {
+    font-size: 22px;
+  }
+  #about h2 {
+    font-size: 55px;
+  }
+}
+
+
+
+/* ===========================
+   🔵 شاشات اللابتوب 992px–1199px
+=========================== */
+@media (max-width: 1199px) {
+  .contanir {
+    width: 85%;
+  }
+  .texts p {
+    font-size: 20px;
+  }
+  #about h2 {
+    font-size: 45px;
+  }
+}
+
+
+
+/* ===========================
+   🟣 التابلت 768px–991px
+=========================== */
+@media (max-width: 991px) {
+  .contanir {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .photo img {
+    width: 70%;
+    margin: 0 auto;
+  }
+
+  .texts p {
+    font-size: 18px;
+  }
+
+  #about h2 {
+    font-size: 40px;
+  }
+}
+
+
+
+/* ===========================
+   🟢 الموبايل المتوسط 576px–767px
+=========================== */
+@media (max-width: 767px) {
+  .contanir {
+    width: 90%;
+  }
+
+  .texts p {
+    font-size: 17px;
+  }
+
+  .photo img {
+    width: 90%;
+  }
+
+  #about h2 {
+    font-size: 35px;
+  }
+}
+
+
+
+/* ===========================
+   🔴 الموبايل الصغير أقل من 576px
+=========================== */
+@media (max-width: 576px) {
+
+  #about h2 {
+    font-size: 30px;
+  }
+
+  .texts p {
+    font-size: 16px;
+  }
+
+  .contanir {
+    gap: 10px;
+  }
+
+  .btn button {
+    padding: 12px 20px;
+  }
+
+  .photo img {
+    width: 100%;
+  }
+}
+
+/* ===========================
+     MEDIA QUERY
+   =========================== */
+
+/* الموبايل الصغير: أقل من 576px */
+@media (max-width: 575px) {
+
+  #offer {
+    height: auto;
+    padding: 40px 0;
+  }
+
+  .offer-items {
+    flex-direction: column;
+    margin-top: 50px;
+    gap: 40px;
+  }
+
+  .item {
+    width: 90%;
+  }
+
+  .item img {
+    width: 150px;
+  }
+
+  .offer-titel h3 {
+    font-size: 24px;
+  }
+
+  .offer-titel p {
+    font-size: 16px;
+  }
+}
+
+/* الموبايل الكبير / التابلت الصغير: 576px - 767px */
+@media (min-width: 576px) and (max-width: 767px) {
+
+  #offer {
+    height: auto;
+    padding: 50px 0;
+  }
+
+  .offer-items {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .item {
+    width: 45%;
+  }
+
+  .item img {
+    width: 170px;
+  }
+}
+
+
+/* التابلت: 768px - 991px */
+@media (min-width: 768px) and (max-width: 991px) {
+
+  #offer {
+    height: auto;
+    padding: 60px 0;
+  }
+
+  .offer-items {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .item {
+    width: 30%;
+  }
+
+  .item img {
+    width: 180px;
+  }
+}
+
+
+/* اللاب توب المتوسط: 992px - 1199px */
+@media (min-width: 992px) and (max-width: 1199px) {
+
+  .item img {
+    width: 200px;
+  }
+
+  .offer-items {
+    gap: 40px;
+  }
+}
+
+
+/* الشاشات الكبيرة جدًا: فوق 1200px */
+@media (min-width: 1200px) {
+  .item img {
+    width: 220px;
+  }
+}
+
+/* ===========================
+       MEDIA QUERIES
+   =========================== */
+
+/* الموبايل الصغير — أقل من 576px */
+@media (max-width: 575px) {
+
+  #menu .menu--item {
+    grid-template-columns: 1fr;
+  }
+
+  #menu .menu-item-left {
+    flex-direction: column;
+    text-align: center;
+    margin: 20px auto;
+    gap: 10px;
+  }
+
+  #menu .menu-item-left img {
+    width: 70px;
+  }
+
+  #menu .menu-txt h2 {
+    font-size: 26px;
+  }
+
+  #menu .menu-txt p {
+    font-size: 15px;
+  }
+
+  #menu span {
+    position: static;
+    margin-left: 5px;
+  }
+
+  .txt-h3 {
+    justify-content: center;
+  }
+}
+
+
+
+/* موبايل كبير / تابلت صغير — 576px إلى 767px */
+@media (min-width: 576px) and (max-width: 767px) {
+
+  #menu .menu--item {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  #menu .menu-item-left {
+    margin: 25px auto;
+  }
+
+  #menu .menu-item-left img {
+    width: 80px;
+  }
+
+  .txt-h3 {
+    font-size: 20px;
+  }
+}
+
+
+
+/* تابلت — 768px إلى 991px */
+@media (min-width: 768px) and (max-width: 991px) {
+
+  #menu .menu--item {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #menu .menu-item-left {
+    margin: 30px;
+  }
+
+  #menu .menu-item-left img {
+    width: 90px;
+  }
+}
+
+
+
+/* لاب توب متوسط — 992px إلى 1199px */
+@media (min-width: 992px) and (max-width: 1199px) {
+
+  #menu .menu--item {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #menu .menu-item-left img {
+    width: 100px;
+  }
+}
+
+
+
+/* شاشات كبيرة — فوق 1200px */
+@media (min-width: 1200px) {
+
+  #menu .menu--item {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #menu .menu-item-left img {
+    width: 110px;
+  }
+}
+/* ===========================
+     MEDIA QUERIES DAYTIME
+   =========================== */
+
+/* الموبايل الصغير — أقل من 576px */
+@media (max-width: 575px) {
+
+  #daytime {
+    background-attachment: scroll;
+    padding: 50px 0;
+  }
+
+  #daytime .daytime-items {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .daytime-item img {
+    width: 80px;
+  }
+
+  .daytime-item h3 {
+    font-size: 22px;
+  }
+
+  .daytime-item p {
+    font-size: 16px;
+  }
+}
+
+/* موبايل كبير / تابلت صغير — 576px إلى 767px */
+@media (min-width: 576px) and (max-width: 767px) {
+
+  #daytime .daytime-items {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+  }
+
+  .daytime-item img {
+    width: 90px;
+  }
+
+  .daytime-item h3 {
+    font-size: 24px;
+  }
+}
+
+/* تابلت — 768px إلى 991px */
+@media (min-width: 768px) and (max-width: 991px) {
+
+  #daytime .daytime-items {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 80px;
+  }
+
+  .daytime-item img {
+    width: 100px;
+  }
+
+  .daytime-item h3 {
+    font-size: 26px;
+  }
+}
+
+/* لاب توب متوسط — 992px إلى 1199px */
+@media (min-width: 992px) and (max-width: 1199px) {
+
+  #daytime .daytime-items {
+    gap: 120px;
+  }
+
+  .daytime-item img {
+    width: 110px;
+  }
+}
+
+/* شاشات فوق الـ 1200px (الديسكتوب) */
+@media (min-width: 1200px) {
+
+  #daytime .daytime-items {
+    gap: 180px;
+  }
+
+  .daytime-item img {
+    width: 120px;
+  }
+}
+/* ===========================
+       CONTACT — MEDIA QUERIES
+   =========================== */
+
+/* الموبايل الصغير — أقل من 576px */
+@media (max-width: 575px) {
+
+  #contact .contanir {
+    padding: 20px;
+  }
+
+  #contact .contact-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #contact .contact-info,
+  #contact form {
+    width: 100%;
+    margin: 0;
+  }
+
+  #contact form {
+    margin-top: 30px;
+  }
+
+  form input,
+  form textarea {
+    padding: 15px;
+    margin: 15px 0;
+  }
+
+  #contact .contact-info h3 {
+    font-size: 22px;
+  }
+
+  #contact .contact-info p {
+    font-size: 15px;
+  }
+
+  #contact .contact-info a i {
+    margin: 5px;
+  }
+}
+
+
+
+/* موبايل كبير / تابلت صغير — 576px إلى 767px */
+@media (min-width: 576px) and (max-width: 767px) {
+
+  #contact .contact-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #contact .contact-info,
+  #contact form {
+    width: 100%;
+    margin: 0;
+  }
+
+  #contact form {
+    margin-top: 30px;
+  }
+
+  form input,
+  form textarea {
+    padding: 18px;
+  }
+}
+
+
+
+/* تابلت — 768px إلى 991px */
+@media (min-width: 768px) and (max-width: 991px) {
+
+  #contact .contact-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #contact .contact-info,
+  #contact form {
+    width: 80%;
+    margin: auto;
+  }
+
+  #contact form {
+    margin-top: 40px;
+  }
+}
+
+
+
+/* لاب توب متوسط — 992px إلى 1199px */
+@media (min-width: 992px) and (max-width: 1199px) {
+
+  #contact .contact-content {
+    gap: 40px;
+  }
+
+  form {
+    margin-left: 80px;
+  }
+}
+
+
+
+/* شاشات كبيرة — فوق 1200px */
+@media (min-width: 1200px) {
+
+  #contact .contact-content {
+    gap: 80px;
+  }
+
+  form {
+    margin-left: 150px;
+  }
+}
